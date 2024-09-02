@@ -1,1 +1,1 @@
-Welcome to the DebianLikeBitrixVM wiki!
+# Документация по вызовам методов меню из консоли
